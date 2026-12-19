@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>IELTS Preparation | LinguaPath</title>
+
+    <link rel="stylesheet" href="ielts.css">
+
+    <script src="ielts.js" defer></script>
+<link rel="stylesheet" href="lingua-ai.css">
+
+<script src="lingua-ai.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            LinguaPath
+        </a>
+
+        <a href="dashboard.html" class="dashboard-link">
+            Dashboard
+        </a>
+
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <span class="eyebrow">
+                LINGUAPATH IELTS
+            </span>
+
+            <h1>IELTS Preparation</h1>
+
+            <p>
+                Practice, improve and achieve
+                your target band score.
+            </p>
+
+        </section>
+
+        <nav class="exam-tabs" aria-label="Exam sections">
+
+            <button class="tab active"
+                    data-section="full"
+                    aria-pressed="true">
+                Full Mock
+            </button>
+
+            <button class="tab"
+                    data-section="reading"
+                    aria-pressed="false">
+                Reading
+            </button>
+
+            <button class="tab"
+                    data-section="listening"
+                    aria-pressed="false">
+                Listening
+            </button>
+
+            <button class="tab"
+                    data-section="writing"
+                    aria-pressed="false">
+                Writing
+            </button>
+
+            <button class="tab"
+                    data-section="speaking"
+                    aria-pressed="false">
+                Speaking
+            </button>
+
+        </nav>
+
+        <section class="catalog-header">
+
+            <h2 id="sectionTitle">
+                Full Mock Tests
+            </h2>
+
+            <span id="testCount"></span>
+
+        </section>
+
+        <p id="catalogStatus"
+           class="catalog-status"
+           role="status">
+            Loading tests...
+        </p>
+
+        <section id="examCatalog"
+                 class="exam-grid">
+        </section>
+
+    </main>
+
+</body>
+</html>

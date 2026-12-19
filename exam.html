@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>IELTS Exam | LinguaPath</title>
+
+    <link rel="stylesheet" href="exam.css">
+    <script src="exam.js" defer></script>
+</head>
+
+<body>
+
+    <header class="exam-header">
+
+        <a href="ielts.html" class="logo">
+            LinguaPath
+        </a>
+
+        <h1 id="examTitle">IELTS Exam</h1>
+
+        <div id="timer" class="timer">
+            --:--
+        </div>
+
+    </header>
+
+    <p id="examStatus" role="status">
+        Loading exam...
+    </p>
+
+    <main id="examContent" hidden>
+
+        <div class="exam-layout">
+
+            <section class="reading-panel">
+
+                <h2 id="partTitle"></h2>
+
+                <p id="partInstructions"></p>
+
+                <div id="passage"></div>
+
+            </section>
+
+            <section class="question-panel">
+
+                <p id="questionNumber"></p>
+
+                <h2 id="questionText"></h2>
+
+                <div id="answerOptions"></div>
+
+                <p id="saveStatus"
+                   role="status"></p>
+
+                <div class="question-actions">
+
+                    <button id="previousButton"
+                            type="button">
+                        Previous
+                    </button>
+
+                    <button id="nextButton"
+                            type="button">
+                        Next
+                    </button>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <footer class="exam-footer">
+
+            <div id="questionNavigation"></div>
+
+            <div class="footer-actions">
+
+                <span id="answeredCount"></span>
+
+                <button id="finishButton"
+                        type="button">
+                    Finish Test
+                </button>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+    <section id="resultPanel" hidden>
+
+        <h2>Exam Completed</h2>
+
+        <div id="resultSummary"></div>
+
+        <button id="retryScoreButton"
+                type="button" hidden>
+            Retry scoring
+        </button>
+
+        <a href="ielts.html">
+            Return to IELTS catalog
+        </a>
+
+    </section>
+
+</body>
+</html>

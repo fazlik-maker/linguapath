@@ -1,0 +1,95 @@
+
+.courses-hero {
+    text-align: center;
+    padding: 75px 0 50px;
+}
+
+.courses-hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.courses-hero p {
+    color: var(--muted);
+    max-width: 620px;
+    margin: auto;
+}
+
+.levels-section {
+    padding-bottom: 90px;
+}
+
+.levels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.level-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 30px;
+    transition: 0.2s;
+}
+
+.level-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+}
+
+.level-badge {
+    display: inline-block;
+    background: #eeedff;
+    color: var(--primary);
+    font-size: 18px;
+    font-weight: 800;
+    padding: 12px 16px;
+    border-radius: 12px;
+}
+
+.level-card h2 {
+    margin: 20px 0 12px;
+    font-size: 23px;
+}
+
+.level-card p {
+    color: var(--muted);
+    min-height: 75px;
+}
+
+.level-meta {
+    color: #94a3b8;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+.level-card button {
+    width: 100%;
+    background: var(--primary);
+    border: 0;
+    color: white;
+    padding: 13px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.level-card button:hover {
+    background: var(--primary-dark);
+}
+
+@media (max-width: 900px) {
+    .levels-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .levels-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-hero h1 {
+        font-size: 30px;
+    }
+}

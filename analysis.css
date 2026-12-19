@@ -1,0 +1,167 @@
+
+.analysis-container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 35px 24px 80px;
+}
+
+.analysis-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.analysis-heading h1 {
+    font-size: 34px;
+    margin-top: 8px;
+}
+
+.analysis-score {
+    background: #f0efff;
+    color: #635bff;
+    border-radius: 12px;
+    padding: 18px 24px;
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.analysis-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.analysis-passage,
+.analysis-questions {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 28px;
+}
+
+.analysis-passage h2,
+.analysis-questions h2 {
+    margin-bottom: 24px;
+}
+
+.analysis-passage p {
+    line-height: 2;
+    margin-bottom: 24px;
+}
+
+.analysis-question {
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.analysis-question h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.analysis-question p {
+    margin: 9px 0;
+}
+
+.analysis-question.correct {
+    border-left: 5px solid #16a34a;
+}
+
+.analysis-question.incorrect {
+    border-left: 5px solid #dc2626;
+}
+
+.analysis-question.active {
+    outline: 2px solid #635bff;
+}
+
+.answer-good {
+    color: #15803d;
+    font-weight: 700;
+}
+
+.answer-bad {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+.answer-explanation {
+    background: #f8faff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 14px;
+    line-height: 1.6;
+}
+
+.evidence {
+    background: #d9fbe5;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    border-radius: 3px;
+}
+
+.evidence.wrong-answer {
+    background: #fee2e2;
+}
+
+.review-button {
+    margin-top: 10px;
+    border: 1px solid #635bff;
+    border-radius: 8px;
+    background: white;
+    color: #635bff;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+@media (max-width: 850px) {
+    .analysis-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .analysis-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* Date Filters */
+
+.admin-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#datePeriod {
+    background: white;
+    color: #17172b;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 13px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: 0.2s;
+}
+
+#datePeriod:hover {
+    border-color: #635bff;
+}
+
+#datePeriod:focus {
+    border-color: #635bff;
+    box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.1);
+}
+
+#datePeriod:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}

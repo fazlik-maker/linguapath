@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Mock Test — LinguaPath</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mock-test.css">
+<link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+    <header class="test-header">
+        <a href="index.html" class="test-brand">LinguaPath</a>
+        <span id="testTimer">10:00</span>
+    </header>
+
+    <main class="test-layout">
+        <section class="test-panel">
+            <h1 id="testTitle"></h1>
+            <h2 id="passageTitle"></h2>
+            <div id="passageContent"></div>
+        </section>
+
+        <section class="test-panel">
+            <h2>Questions</h2>
+            <p>Select the correct answer for each question.</p>
+            <div id="questionsContainer"></div>
+            <button id="submitTest" class="test-primary">
+                Finish Test
+            </button>
+        </section>
+    </main>
+
+    <script src="tests/reading-demo.js"></script>
+    <script src="test-sync.js"></script>
+<script src="analytics.js"></script>
+<script src="mock-test.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>

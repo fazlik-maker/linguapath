@@ -1,0 +1,168 @@
+
+.coming-soon {
+    background: #f5f4ff;
+    padding: 24px;
+    border-radius: 14px;
+    margin-bottom: 24px;
+}
+
+.coming-soon h2 {
+    font-size: 21px;
+    margin: 0 0 12px;
+}
+
+.coming-soon p {
+    color: #6b7280;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.register-link,
+.secondary-link {
+    display: block;
+    padding: 16px;
+    border-radius: 11px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.register-link {
+    background: #635bff;
+    color: white;
+}
+
+.secondary-link {
+    border: 1px solid #635bff;
+    color: #635bff;
+}
+
+#registerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #25253d;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid #dce0e8;
+    border-radius: 11px;
+    font-size: 15px;
+    background: #fafbfc;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #635bff;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.1);
+}
+
+.show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.show-password input {
+    accent-color: #635bff;
+}
+
+#registerButton {
+    width: 100%;
+    padding: 17px;
+    background: #635bff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#registerButton:hover {
+    background: #5147e5;
+}
+
+#registerButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#registerMessage:empty {
+    display: none;
+}
+
+#registerMessage.error {
+    padding: 14px;
+    border-radius: 9px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+#registerMessage.success {
+    padding: 14px;
+    border-radius: 9px;
+    background: #f0fdf4;
+    color: #15803d;
+    font-size: 14px;
+}
+
+#loginForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#loginButton {
+    width: 100%;
+    padding: 17px;
+    background: #635bff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#loginButton:hover {
+    background: #5147e5;
+}
+
+#loginButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#loginMessage:empty {
+    display: none;
+}
+
+#loginMessage.error {
+    padding: 14px;
+    border-radius: 10px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 14px;
+}

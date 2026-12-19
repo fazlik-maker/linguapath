@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account — LinguaPath</title>
+    <link rel="stylesheet" href="welcome.css">
+    <link rel="stylesheet" href="register.css">
+<link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+    <main class="welcome-page">
+        <section class="welcome-card">
+            <a href="index.html" class="logo">LinguaPath</a>
+
+            <span class="welcome-label">START YOUR JOURNEY</span>
+
+            <h1>Create your account.</h1>
+
+            <p class="welcome-description">
+                Track your progress, prepare for IELTS
+                and improve your English.
+            </p>
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        minlength="2"
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        maxlength="254"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="At least 12 characters"
+                        autocomplete="new-password"
+                        minlength="12"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">
+                        Confirm password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Repeat your password"
+                        autocomplete="new-password"
+                        minlength="12"
+                        required
+                    >
+                </div>
+
+                <label class="show-password">
+                    <input type="checkbox" id="showPassword">
+                    Show passwords
+                </label>
+
+                <div id="registerMessage"
+                     role="status"
+                     aria-live="polite"></div>
+
+                <button type="submit" id="registerButton">
+                    Create Free Account →
+                </button>
+
+            </form>
+
+            <p class="welcome-footer">
+                <a href="index.html">Return to homepage</a>
+            </p>
+
+        </section>
+    </main>
+
+    <script src="register.js"></script>
+<script src="analytics.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>

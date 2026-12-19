@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading Analysis — LinguaPath</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mock-test.css">
+    <link rel="stylesheet" href="analysis.css">
+<link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+    <header class="test-header">
+        <a class="test-brand" href="index.html">LinguaPath</a>
+        <a href="results.html">← Back to Results</a>
+    </header>
+
+    <main class="analysis-container">
+        <div class="analysis-heading">
+            <div>
+                <p>IELTS Academic · Demo Test</p>
+                <h1>Reading Analysis</h1>
+            </div>
+            <div id="analysisScore" class="analysis-score"></div>
+        </div>
+
+        <div class="analysis-layout">
+            <section class="analysis-passage">
+                <h2 id="analysisPassageTitle"></h2>
+                <div id="analysisPassage"></div>
+            </section>
+
+            <section class="analysis-questions">
+                <h2>Answer Review</h2>
+                <div id="analysisQuestions"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="tests/reading-demo.js"></script>
+    <script src="analysis.js"></script>
+<script src="analytics.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaPath — Learn English</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">L</span>
+            LinguaPath
+        </a>
+        
+<a href="test-entry.html" class="mock-test-link">
+    Take Free IELTS Mock Test →
+</a>
+
+
+        <nav class="nav">
+            <a href="#home" data-i18n="home">Главная</a>
+            <a href="courses.html" data-i18n="courses">Курсы</a>
+            <a href="#ielts" data-i18n="ielts">IELTS</a>
+            <a href="#features" data-i18n="features">Возможности</a>
+        </nav>
+
+        <div class="header-actions">
+            <select id="languageSelect" aria-label="Язык сайта">
+                <option value="ru">RU</option>
+                <option value="uz">UZ</option>
+                <option value="en">EN</option>
+            </select>
+            <button class="login-btn" data-i18n="login">Войти</button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="eyebrow">YOUR ENGLISH JOURNEY STARTS HERE</span>
+
+                <h1 data-i18n="heroTitle">
+                    Английский для жизни и IELTS
+                </h1>
+
+                <p data-i18n="heroDescription">
+                    Изучай английский от A1 до C2,
+                    готовься к IELTS и отслеживай
+                    свой прогресс на одной платформе.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#courses.html" class="primary-btn"
+                       data-i18n="startLearning">
+                        Начать обучение
+                    </a>
+                    <a href="#ielts" class="secondary-btn"
+                       data-i18n="exploreIELTS">
+                        Подготовка к IELTS
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div><strong>A1–C2</strong><span>English Levels</span></div>
+                    <div><strong>4</strong><span>IELTS Skills</span></div>
+                    <div><strong>3</strong><span>Languages</span></div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="visual-top">
+                        <span>YOUR LEARNING SPACE</span>
+                        <span class="online-dot"></span>
+                    </div>
+                    <div class="visual-icon">🎓</div>
+                    <h2>Unlock your English potential</h2>
+                    <p>Learn • Practice • Improve</p>
+                    <div class="skill-tags">
+                        <span>Speaking</span>
+                        <span>Reading</span>
+                        <span>Writing</span>
+                        <span>Listening</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container" id="courses">
+        <div class="section-heading">
+            <span class="section-label">LEARNING PATHS</span>
+            <h2 data-i18n="choosePath">Выбери свой путь</h2>
+            <p data-i18n="choosePathDesc">
+                Учись для повседневной жизни или готовься к экзамену.
+            </p>
+        </div>
+
+        <div class="path-grid">
+            <article class="path-card everyday">
+                <div class="path-icon">🌍</div>
+                <span class="path-level">A1 — C2</span>
+                <h3>Everyday English</h3>
+                <p data-i18n="everydayDesc">
+                    Грамматика, словарь и разговорный английский
+                    для реальных ситуаций.
+                </p>
+                <a href="#features" data-i18n="explore">Подробнее →</a>
+            </article>
+
+            <article class="path-card ielts-card" id="ielts">
+                <div class="path-icon">🏆</div>
+                <span class="path-level">IELTS ACADEMY</span>
+                <h3>IELTS Preparation</h3>
+                <p data-i18n="ieltsDesc">
+                    Listening, Reading, Writing и Speaking.
+                    Тренируй навыки и готовься к экзамену.
+                </p>
+                <a href="#features" data-i18n="explore">Подробнее →</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="section features-section" id="features">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">WHY LINGUAPATH</span>
+                <h2 data-i18n="featuresTitle">Всё для твоего прогресса</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span>📚</span>
+                    <h3 data-i18n="lessons">Интерактивные уроки</h3>
+                </div>
+                <div class="feature-card">
+                    <span>🎧</span>
+                    <h3 data-i18n="practice">IELTS Practice</h3>
+                </div>
+                <div class="feature-card">
+                    <span>🤖</span>
+                    <h3 data-i18n="aiTutor">ИИ-преподаватель</h3>
+                </div>
+                <div class="feature-card">
+                    <span>📊</span>
+                    <h3 data-i18n="progress">Отслеживание прогресса</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <strong>LinguaPath</strong>
+        <p>© 2026 LinguaPath. Learn. Practice. Achieve.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="analytics.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard — LinguaPath</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <aside class="admin-sidebar">
+
+        <a href="index.html" class="admin-logo">
+            LinguaPath
+        </a>
+
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+            <a href="#overview" class="active">
+                Overview
+            </a>
+
+            <a href="#traffic">
+                Website Traffic
+            </a>
+
+            <a href="#devices">
+                Devices
+            </a>
+
+            <a href="#sources">
+                Traffic Sources
+            </a>
+
+            <a href="#pages">
+                Popular Pages
+            </a>
+        <a href="#users">
+    User Management
+</a>
+<a href="#testAnalytics">
+    Test Analytics
+</a>  
+<a href="#conversionAnalytics">
+    Conversion Analytics
+</a>      
+</nav>
+
+        <div class="sidebar-bottom">
+            <a href="dashboard.html">
+                Back to My Account
+            </a>
+
+            <button id="adminLogout">
+                Log Out
+            </button>
+        </div>
+
+    </aside>
+
+    <main class="admin-main">
+
+        <p id="adminStatus" role="status">
+            Checking administrator access...
+        </p>
+
+        <div id="adminContent" hidden>
+
+            <header class="admin-header">
+                <div>
+                    <p class="admin-label">
+                        LINGUAPATH CONTROL CENTER
+                    </p>
+
+                    <h1>Analytics Overview</h1>
+
+                    <p>
+                        Monitor your platform and its performance.
+                    </p>
+                </div>
+
+                <
+<div class="admin-controls">
+
+    <select id="datePeriod" aria-label="Statistics period">
+        <option value="1">Today</option>
+        <option value="7">Last 7 Days</option>
+        <option value="30" selected>Last 30 Days</option>
+        <option value="90">Last 90 Days</option>
+        <option value="all">All Time</option>
+    </select>
+
+    <button id="refreshStats">
+        Refresh Data
+    </button>
+
+</div>
+
+            </header>
+
+            <section id="overview" class="stats-grid">
+
+                <article class="stat-card">
+                    <p>Unique Visitors</p>
+                    <h2 id="uniqueVisitors">—</h2>
+                    <small>Consenting browsers</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Page Views</p>
+                    <h2 id="pageViews">—</h2>
+                    <small>Tracked page views</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Registered Users</p>
+                    <h2 id="registeredUsers">—</h2>
+                    <small>Accounts created in selected period</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Saved Tests</p>
+                    <h2 id="completedTests">—</h2>
+                    <small>Saved practice attempts</small>
+                </article>
+
+            </section>
+
+            <section id="traffic" class="admin-card">
+                <h2>Website Traffic</h2>
+                <p id="trafficPeriodLabel">
+    Activity over the last 30 days
+</p>
+
+                <div id="trafficChart"></div>
+
+                <p class="chart-legend">
+                    Purple — Visitors
+                    · Light purple — Page Views
+                </p>
+            </section>
+
+            <div class="analytics-grid">
+
+                <section id="devices" class="admin-card">
+                    <h2>Devices</h2>
+                    <div id="deviceStats"></div>
+                </section>
+
+                <section id="sources" class="admin-card">
+                    <h2>Traffic Sources</h2>
+                    <div id="sourceStats"></div>
+                </section>
+
+            </div>
+
+            <section id="pages" class="admin-card">
+                <h2>Popular Pages</h2>
+
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Page</th>
+                            <th>Views</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="popularPages"></tbody>
+                </table>
+
+            </section>
+
+<section id="users" class="admin-card">
+
+    <div class="users-heading">
+        <div>
+            <h2>User Management</h2>
+            <p>Manage registered LinguaPath accounts.</p>
+        </div>
+
+        <span id="userCount">—</span>
+    </div>
+
+    <input
+        type="search"
+        id="userSearch"
+        placeholder="Search by name or email..."
+        maxlength="100"
+        aria-label="Search users"
+    >
+
+    <div class="users-table-wrapper">
+        <table class="admin-table users-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Registered</th>
+                    <th>Last Login</th>
+                    <th>Tests</th>
+                </tr>
+            </thead>
+
+            <tbody id="usersTable"></tbody>
+        </table>
+    </div>
+
+    <p id="usersStatus" role="status"></p>
+
+</section>
+
+<section id="testAnalytics" class="admin-card">
+
+    <h2>IELTS Test Analytics</h2>
+
+    <p>Monitor student performance and question difficulty.</p>
+
+    <div class="test-analytics-grid">
+
+        <article class="test-stat">
+            <p>Total Attempts</p>
+            <h3 id="totalTestAttempts">—</h3>
+        </article>
+
+        <article class="test-stat">
+            <p>Unique Students</p>
+            <h3 id="uniqueTestStudents">—</h3>
+        </article>
+
+        <article class="test-stat">
+            <p>Average Accuracy</p>
+            <h3 id="averageAccuracy">—</h3>
+        </article>
+
+        <article class="test-stat">
+            <p>Questions Shown</p>
+            <h3 id="questionsAnalyzed">—</h3>
+        </article>
+
+    </div>
+
+    <div class="test-analytics-panel">
+        <h3>Performance by Section</h3>
+        <div id="sectionPerformance"></div>
+    </div>
+
+    <div class="test-analytics-panel">
+
+        <h3>Most Difficult Questions</h3>
+
+        <p>Questions ranked by answer accuracy.</p>
+
+        <div class="question-legend">
+            <span class="legend-correct">● Correct</span>
+            <span class="legend-incorrect">● Incorrect</span>
+            <span class="legend-skipped">● Skipped</span>
+        </div>
+
+        <div id="questionAnalytics"></div>
+
+    </div>
+
+    <p id="testAnalyticsStatus" role="status"></p>
+
+</section>
+
+<section id="conversionAnalytics" class="admin-card">
+
+    <h2>Conversion Analytics</h2>
+
+    <p>Understand how visitors interact with LinguaPath.</p>
+
+    <p id="conversionPeriodLabel"></p>
+
+    <div class="conversion-grid">
+
+        <article class="conversion-card">
+
+            <h3>IELTS Mock Test Funnel</h3>
+
+            <p>From website visit to test completion.</p>
+
+            <div id="testFunnel"></div>
+
+            <div class="conversion-rates">
+
+                <div>
+                    <small>Start Rate</small>
+                    <h3 id="testStartRate">—</h3>
+                </div>
+
+                <div>
+                    <small>Completion Rate</small>
+                    <h3 id="testCompletionRate">—</h3>
+                </div>
+
+            </div>
+
+        </article>
+
+        <article class="conversion-card">
+
+            <h3>Registration Funnel</h3>
+
+            <p>From website visit to registration click.</p>
+
+            <div id="registrationFunnel"></div>
+
+            <div class="conversion-rates">
+
+                <div>
+                    <small>Registration Click Rate</small>
+                    <h3 id="registrationClickRate">—</h3>
+                </div>
+
+            </div>
+
+        </article>
+
+        <article class="conversion-card">
+
+            <h3>Learning Funnel</h3>
+
+            <p>From website visit to lesson completion.</p>
+
+            <div id="learningFunnel"></div>
+
+            <div class="conversion-rates">
+
+                <div>
+                    <small>Start Rate</small>
+                    <h3 id="learningStartRate">—</h3>
+                </div>
+
+                <div>
+                    <small>Completion Rate</small>
+                    <h3 id="learningCompletionRate">—</h3>
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p id="conversionStatus" role="status"></p>
+
+    <small>
+        Based on consenting browsers and sequential events.
+    </small>
+
+</section>
+
+            <p id="lastUpdated"></p>
+
+        </div>
+
+    </main>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

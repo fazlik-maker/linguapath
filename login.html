@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — LinguaPath</title>
+
+    <link rel="stylesheet" href="welcome.css">
+    <link rel="stylesheet" href="register.css">
+<link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+    <main class="welcome-page">
+        <section class="welcome-card">
+
+            <a href="index.html" class="logo">
+                LinguaPath
+            </a>
+
+            <span class="welcome-label">
+                CONTINUE YOUR JOURNEY
+            </span>
+
+            <h1>Welcome back.</h1>
+
+            <p class="welcome-description">
+                Log in to continue learning and track
+                your English progress.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <label class="show-password">
+                    <input type="checkbox" id="showPassword">
+                    Show password
+                </label>
+
+                <div id="loginMessage"
+                     role="status"
+                     aria-live="polite"></div>
+
+                <button type="submit" id="loginButton">
+                    Log In →
+                </button>
+
+            </form>
+
+            <p class="welcome-footer">
+                Don't have an account?
+                <a href="register.html">Sign up</a>
+            </p>
+
+        </section>
+    </main>
+
+    <script src="login.js"></script>
+<script src="analytics.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Courses — LinguaPath</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="courses.css">
+<link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">L</span>
+            LinguaPath
+        </a>
+
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="courses.html">Курсы</a>
+            <a href="index.html#ielts">IELTS</a>
+        </nav>
+
+        <div class="header-actions">
+            <select id="languageSelect">
+                <option value="ru">RU</option>
+                <option value="uz">UZ</option>
+                <option value="en">EN</option>
+            </select>
+            <button class="login-btn">Войти</button>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="courses-hero">
+        <span class="section-label">EVERYDAY ENGLISH</span>
+        <h1 data-i18n="coursesPageTitle">Изучай английский шаг за шагом</h1>
+        <p data-i18n="coursesPageDesc">
+            Выбери свой уровень и начни обучение.
+            Каждый уровень включает уроки, практику и тесты.
+        </p>
+    </section>
+
+    <section class="levels-section">
+        <div class="levels-grid">
+
+            <article class="level-card">
+                <span class="level-badge">A1</span>
+                <h2>Beginner</h2>
+                <p>Основы английского языка, простые слова и предложения.</p>
+                <div class="level-meta">12 уроков · Начальный уровень</div>
+                <button onclick="openLevel('A1')">Начать обучение →</button>
+            </article>
+
+            <article class="level-card">
+                <span class="level-badge">A2</span>
+                <h2>Elementary</h2>
+                <p>Повседневные диалоги, базовая грамматика и новые слова.</p>
+                <div class="level-meta">12 уроков · Базовый уровень</div>
+                <button onclick="openLevel('A2')">Начать обучение →</button>
+            </article>
+
+            <article class="level-card">
+                <span class="level-badge">B1</span>
+                <h2>Intermediate</h2>
+                <p>Разговорная практика, времена и более сложные тексты.</p>
+                <div class="level-meta">12 уроков · Средний уровень</div>
+                <button onclick="openLevel('B1')">Начать обучение →</button>
+            </article>
+
+            <article class="level-card">
+                <span class="level-badge">B2</span>
+                <h2>Upper-Intermediate</h2>
+                <p>Сложная грамматика, дискуссии и академические темы.</p>
+                <div class="level-meta">12 уроков · Продвинутый уровень</div>
+                <button onclick="openLevel('B2')">Начать обучение →</button>
+            </article>
+
+            <article class="level-card">
+                <span class="level-badge">C1</span>
+                <h2>Advanced</h2>
+                <p>Свободное общение, академическое письмо и сложные тексты.</p>
+                <div class="level-meta">12 уроков · Высокий уровень</div>
+                <button onclick="openLevel('C1')">Начать обучение →</button>
+            </article>
+
+            <article class="level-card">
+                <span class="level-badge">C2</span>
+                <h2>Proficiency</h2>
+                <p>Тонкости английского языка и профессиональная коммуникация.</p>
+                <div class="level-meta">12 уроков · Экспертный уровень</div>
+                <button onclick="openLevel('C2')">Начать обучение →</button>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+<script src="courses.js"></script>
+<script src="analytics.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>

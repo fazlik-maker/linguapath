@@ -1,0 +1,55 @@
+
+.test-information {
+    background: #f5f4ff;
+    padding: 18px 22px;
+    border-radius: 14px;
+    margin-bottom: 28px;
+}
+
+.test-information p {
+    margin: 10px 0;
+}
+
+.email-label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#resultEmail {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.email-notice {
+    color: #6b7280;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.start-button,
+.skip-button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 14px;
+}
+
+.start-button {
+    background: #635bff;
+    color: white;
+    border: none;
+}
+
+.skip-button {
+    background: white;
+    color: #635bff;
+    border: 1px solid #635bff;
+}

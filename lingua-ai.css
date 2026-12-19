@@ -1,0 +1,260 @@
+/* Global Lingua AI */
+
+.lingua-ai-widget {
+    --ai-primary: #635bff;
+    --ai-text: #182033;
+
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 10000;
+    font-family: Arial, sans-serif;
+}
+
+.lingua-ai-widget * {
+    box-sizing: border-box;
+}
+
+.lingua-ai-widget [hidden] {
+    display: none !important;
+}
+
+.lingua-ai-toggle {
+    width: 62px;
+    height: 62px;
+
+    display: grid;
+    place-items: center;
+
+    margin-left: auto;
+
+    background: var(--ai-primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 28px rgba(99, 91, 255, 0.35);
+
+    transition: transform 0.2s;
+}
+
+.lingua-ai-toggle:hover {
+    transform: scale(1.07);
+}
+
+.lingua-ai-toggle svg {
+    width: 29px;
+    height: 29px;
+}
+
+.lingua-ai-panel {
+    width: 390px;
+    height: min(570px, calc(100dvh - 120px));
+
+    margin-bottom: 16px;
+
+    background: white;
+    border: 1px solid #e6e8f0;
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 50px rgba(24, 32, 51, 0.15);
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+.lingua-ai-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 19px;
+
+    border-bottom: 1px solid #e6e8f0;
+}
+
+.lingua-ai-avatar {
+    width: 43px;
+    height: 43px;
+
+    background: var(--ai-primary);
+    color: white;
+
+    border-radius: 13px;
+
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.lingua-ai-avatar svg {
+    width: 25px;
+    height: 25px;
+}
+
+.lingua-ai-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+.lingua-ai-heading h3 {
+    margin: 0 0 5px;
+    color: var(--ai-text);
+    font-size: 17px;
+}
+
+.lingua-ai-heading p {
+    margin: 0;
+    color: #788195;
+    font-size: 12px;
+}
+
+.lingua-ai-close {
+    background: transparent;
+    border: none;
+    color: #788195;
+    font-size: 25px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.lingua-ai-context {
+    padding: 12px 19px;
+    background: #f7f6ff;
+    color: #635bff;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.lingua-ai-messages {
+    flex: 1;
+    min-height: 0;
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.lingua-ai-message {
+    max-width: 90%;
+
+    padding: 15px;
+
+    border-radius: 14px;
+
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.lingua-ai-message.assistant {
+    align-self: flex-start;
+    background: #f2f3f8;
+    color: var(--ai-text);
+}
+
+.lingua-ai-message.user {
+    align-self: flex-end;
+    background: var(--ai-primary);
+    color: white;
+}
+
+.lingua-ai-composer {
+    padding: 16px;
+    border-top: 1px solid #e6e8f0;
+}
+
+.lingua-ai-input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 9px;
+
+    border: 1px solid #e6e8f0;
+    border-radius: 13px;
+}
+
+.lingua-ai-input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    padding: 7px;
+
+    font-size: 14px;
+    color: var(--ai-text);
+    font-family: inherit;
+}
+
+.lingua-ai-input-row:focus-within {
+    border-color: var(--ai-primary);
+}
+
+.lingua-ai-send {
+    width: 38px;
+    height: 38px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    background: var(--ai-primary);
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.lingua-ai-send svg {
+    width: 20px;
+    height: 20px;
+}
+
+.lingua-ai-send:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.lingua-ai-footer {
+    font-size: 11px;
+    color: #98a2b3;
+    text-align: center;
+    margin: 12px 0 0;
+}
+
+@media (max-width: 480px) {
+
+    .lingua-ai-widget {
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .lingua-ai-panel {
+        width: calc(100vw - 24px);
+        height: min(570px, calc(100dvh - 105px));
+    }
+
+    .lingua-ai-toggle {
+        width: 56px;
+        height: 56px;
+    }
+
+}

@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — LinguaPath</title>
+    <link rel="stylesheet" href="dashboard.css">
+<link rel="stylesheet" href="analytics.css">
+<link rel="stylesheet" href="lingua-ai.css">
+
+<script src="lingua-ai.js" defer></script>
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <a href="index.html" class="brand">
+            LinguaPath
+        </a>
+
+        <button id="logoutButton">Log Out</button>
+    </header>
+
+    <main id="dashboardContent" hidden>
+
+        <section class="dashboard-hero">
+            <p>YOUR PERSONAL DASHBOARD</p>
+
+            <h1>Welcome, <span id="userName"></span>!</h1>
+
+            <p>Ready to improve your English today?</p>
+        </section>
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <p>IELTS Overall Band</p>
+                <h2>—</h2>
+                <small>No saved full test</small>
+            </article>
+
+            <article class="stat-card">
+                <p>Lessons Completed</p>
+                <h2>—</h2>
+                <small>Progress sync coming soon</small>
+            </article>
+
+            <article class="stat-card">
+                <p>English Level</p>
+                <h2>—</h2>
+                <small>Not assessed yet</small>
+            </article>
+
+            <article class="stat-card">
+                <p>Saved Mock Tests</p>
+                <h2>—</h2>
+                <small>History coming soon</small>
+            </article>
+
+        </section>
+
+        <h2>Continue Learning</h2>
+
+        <section class="action-grid">
+
+            <article class="action-card">
+                <h2>IELTS Practice</h2>
+                <p>Practice with our IELTS Reading demo.</p>
+                <a href="test-entry.html">Start Practice →</a>
+            </article>
+
+            <article class="action-card">
+                <h2>English Courses</h2>
+                <p>Explore English levels from A1 to C2.</p>
+                <a href="courses.html">Explore Courses →</a>
+            </article>
+
+        </section>
+
+<section class="history-section">
+
+    <div class="history-heading">
+        <h2>My Test History</h2>
+        <span id="historyCount">0 tests</span>
+    </div>
+
+    <div id="pendingTestCard" class="pending-test" hidden>
+        <h3>Unsaved IELTS Practice Result</h3>
+
+        <p>
+            Save your own previous test result
+            to your account.
+        </p>
+
+        <button id="savePendingTest">
+            Save to My Account
+        </button>
+
+        <p id="pendingMessage" role="status"></p>
+    </div>
+
+    <div id="testHistory">
+        <p>Loading test history...</p>
+    </div>
+
+</section>
+
+        <section class="profile-card">
+            <h2>Your Account</h2>
+            <p id="userEmail"></p>
+        </section>
+
+    </main>
+
+    <p id="dashboardStatus" role="status">
+        Loading your account...
+    </p>
+<script src="test-sync.js"></script>
+    <script src="dashboard.js"></script>
+<script src="analytics.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>

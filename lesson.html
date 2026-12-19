@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson — LinguaPath</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lesson.css">
+<link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">L</span>
+            LinguaPath
+        </a>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="courses.html">Курсы</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container lesson-page">
+
+    <a href="courses.html" class="back-link">
+        ← Вернуться к курсам
+    </a>
+
+    <section class="lesson-heading">
+        <span id="lessonLevel" class="section-label"></span>
+        <h1 id="lessonTitle">Загрузка урока...</h1>
+        <p id="lessonDescription"></p>
+    </section>
+
+    <section class="lesson-section">
+        <h2>📚 Vocabulary</h2>
+        <div id="vocabularyList" class="vocabulary-grid"></div>
+    </section>
+
+    <section class="lesson-section">
+        <h2>🧠 Grammar</h2>
+        <div id="grammarContent"></div>
+    </section>
+
+    <section class="lesson-section">
+        <h2>✏️ Practice Test</h2>
+        <div id="quizContainer"></div>
+        <button id="checkAnswers" class="lesson-button">
+            Проверить ответы
+        </button>
+        <div id="quizResult" aria-live="polite"></div>
+    </section>
+
+</main>
+
+<script src="lessons/a1/lesson-01.js"></script>
+<script src="analytics.js"></script>
+<script src="lesson.js"></script>
+<script src="analytics-consent.js"></script>
+</body>
+</html>

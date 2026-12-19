@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Exam Results | LinguaPath</title>
+
+    <link rel="stylesheet" href="exam-results.css">
+
+    <script src="exam-results.js" defer></script>
+
+<link rel="stylesheet" href="lingua-ai.css">
+
+<script src="lingua-ai.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            LinguaPath
+        </a>
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+    </header>
+
+    <main class="container">
+
+        <p id="pageStatus" role="status">
+            Loading your results...
+        </p>
+
+        <div id="resultsContent" hidden>
+
+            <section class="result-card">
+
+                <span class="completed-label">
+                    EXAM COMPLETED
+                </span>
+
+                <h1 id="examTitle"></h1>
+
+                <p id="examType"></p>
+
+                <div id="scoreCircle"
+                     class="score-circle">
+
+                    <div class="score-inner">
+
+                        <strong id="scoreValue">
+                            0%
+                        </strong>
+
+                        <span>Score</span>
+
+                    </div>
+
+                </div>
+
+                <h2 id="scoreFraction"></h2>
+
+                <div class="statistics">
+
+                    <div class="stat correct">
+
+                        <strong id="correctCount">0</strong>
+                        <span>Correct</span>
+
+                    </div>
+
+                    <div class="stat incorrect">
+
+                        <strong id="incorrectCount">0</strong>
+                        <span>Incorrect</span>
+
+                    </div>
+
+                    <div class="stat skipped">
+
+                        <strong id="skippedCount">0</strong>
+                        <span>Skipped</span>
+
+                    </div>
+
+                </div>
+
+                <div class="result-meta">
+
+                    <span>Time spent</span>
+
+                    <strong id="timeSpent">
+                        00:00
+                    </strong>
+
+                </div>
+
+                <div class="result-meta">
+
+                    <span>Questions answered</span>
+
+                    <strong id="answeredCount"></strong>
+
+                </div>
+
+                <div class="result-actions">
+
+                    <a href="ielts.html"
+                       class="primary-button">
+                        Back to IELTS
+                    </a>
+
+                    <a id="retryTest"
+                       class="secondary-button">
+                        Retake Test
+                    </a>
+
+                </div>
+
+            </section>
+
+            <section class="analysis-section">
+
+                <h2>Detailed Analysis</h2>
+
+                <p class="subtitle">
+                    Understand your mistakes and improve.
+                </p>
+
+                <nav class="filters"
+                     aria-label="Answer filters">
+
+                    <button class="filter active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        All Questions
+                    </button>
+
+                    <button class="filter"
+                            data-filter="incorrect"
+                            aria-pressed="false">
+                        Mistakes
+                    </button>
+
+                    <button class="filter"
+                            data-filter="correct"
+                            aria-pressed="false">
+                        Correct
+                    </button>
+
+                    <button class="filter"
+                            data-filter="unanswered"
+                            aria-pressed="false">
+                        Skipped
+                    </button>
+
+                </nav>
+
+                <p id="analysisStatus" role="status"></p>
+
+                <div id="advancedAnalysis" class="advanced-analysis" hidden>
+
+    <section class="analysis-passage-panel">
+
+        <div class="analysis-panel-heading">
+
+            <span class="analysis-eyebrow">
+                READING PASSAGE
+            </span>
+
+            <h3 id="analysisPassageTitle"></h3>
+
+        </div>
+
+        <div id="analysisPassageContent"
+             class="analysis-passage-content">
+        </div>
+
+    </section>
+
+    <section class="analysis-question-panel">
+
+        <div id="analysisQuestionContent"></div>
+
+        <div class="analysis-navigation-actions">
+
+            <button id="analysisPrevious"
+                    type="button">
+                Previous
+            </button>
+
+            <span id="analysisQuestionCounter">
+                0 / 0
+            </span>
+
+            <button id="analysisNext"
+                    type="button">
+                Next
+            </button>
+
+        </div>
+
+    </section>
+
+    <div class="analysis-bottom-navigation">
+
+        <div id="analysisQuestionNavigation"></div>
+
+        <div class="analysis-legend">
+
+            <span class="legend-correct">
+                Correct
+            </span>
+
+            <span class="legend-incorrect">
+                Incorrect
+            </span>
+
+            <span class="legend-unanswered">
+                Skipped
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="analysisList"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
